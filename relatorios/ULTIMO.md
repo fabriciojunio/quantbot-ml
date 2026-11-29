@@ -1,6 +1,6 @@
-# QuantBot — Relatório 2026-11-28
+# QuantBot — Relatório 2026-11-29
 
-_Gerado em 28/11/2026 03:44._
+_Gerado em 29/11/2026 02:50._
 
 ## Macro (Banco Central)
 
@@ -11,20 +11,20 @@ _Gerado em 28/11/2026 03:44._
 
 ## Sentimento do mercado (notícias)
 
-- **Hoje:** -0.27 (😀 31 · 😐 187 · 😟 122) via finbert
-- **Média 14 dias:** -0.34
-- **Tendência:** ▃ ▃ ▃ ▅ ▃ ▃ ▁ ▁ ▁ ▃ ▃ ▃ ▃ ▃  (índice −1 medo … +1 otimismo)
-- **Ativos mais citados:** ADA-USD (59), BBDC4.SA (51), ITUB4.SA (44), PETR4.SA (42), VALE3.SA (38), NVDA (28)
+- **Hoje:** -0.23 (😀 33 · 😐 177 · 😟 107) via finbert
+- **Média 14 dias:** -0.33
+- **Tendência:** ▃ ▃ ▅ ▃ ▃ ▁ ▁ ▁ ▃ ▃ ▃ ▃ ▃ ▃  (índice −1 medo … +1 otimismo)
+- **Ativos mais citados:** ADA-USD (59), PETR4.SA (40), VALE3.SA (33), NVDA (28), BBDC4.SA (24), AAPL (22)
 
 ## Carteira simulada (paper — o bot operando sozinho)
 
-- **Valor:** R$10,697.11  (**+6.97%** vs R$10,000 inicial)
-- **Posições abertas:** 12 · **Caixa:** R$430.56
+- **Valor:** R$10,700.70  (**+7.01%** vs R$10,000 inicial)
+- **Posições abertas:** 12 · **Caixa:** R$434.15
 - **Operações fechadas:** 258 (102 no lucro)
 - **Carteira:** AFHI11, AZPL11, GARE11, HGCR11, HREC11, KFOF11, KNHF11, KNHY11, KNSC11, MCCI11, TJKB11, XPML11
 
 ### Desempenho vs benchmark
-- **Período:** 177 dias · **Bot:** +6.97% · **CDI:** +6.40% (a.a. 13.65%)
+- **Período:** 178 dias · **Bot:** +7.01% · **CDI:** +6.44% (a.a. 13.65%)
 - **Alpha vs CDI:** +0.57 pontos percentuais — ✅ acima do CDI
 
 
@@ -36,7 +36,7 @@ _Gerado em 28/11/2026 03:44._
 
 ### O que o bot aprendeu até aqui
 - Melhor perfil de pick: **75-80|12+|neutro** (6 obs, 100% bateram o CDI, +162.0% médio sobre o CDI a.a.).
-- Sentimento → retorno ~7 dias depois: medo: -0.49% (n=51) · neutro: +0.54% (n=113)
+- Sentimento → retorno ~7 dias depois: medo: -0.42% (n=52) · neutro: +0.54% (n=113)
 
 ## FIIs — screening do dia
 
