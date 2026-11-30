@@ -28,8 +28,8 @@
   },
   "sentimento": {
     "medo": {
-      "n": 52,
-      "soma_retorno_fwd": -21.974805102109425
+      "n": 53,
+      "soma_retorno_fwd": -18.726586866907788
     },
     "neutro": {
       "n": 113,
@@ -40,5 +40,5 @@
       "soma_retorno_fwd": 0.0
     }
   },
-  "atualizado_em": "2026-11-29"
+  "atualizado_em": "2026-11-30"
 }

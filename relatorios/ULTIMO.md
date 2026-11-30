@@ -1,31 +1,31 @@
-# QuantBot — Relatório 2026-11-29
+# QuantBot — Relatório 2026-11-30
 
-_Gerado em 29/11/2026 02:50._
+_Gerado em 30/11/2026 03:10._
 
 ## Macro (Banco Central)
 
 - **Selic meta:** 13.75
-- **CDI:** 13.65
+- **CDI:** n/d
 - **IPCA 12m:** 4.63
 - **Dólar:** 5.543
 
 ## Sentimento do mercado (notícias)
 
-- **Hoje:** -0.23 (😀 33 · 😐 177 · 😟 107) via finbert
-- **Média 14 dias:** -0.33
-- **Tendência:** ▃ ▃ ▅ ▃ ▃ ▁ ▁ ▁ ▃ ▃ ▃ ▃ ▃ ▃  (índice −1 medo … +1 otimismo)
-- **Ativos mais citados:** ADA-USD (59), PETR4.SA (40), VALE3.SA (33), NVDA (28), BBDC4.SA (24), AAPL (22)
+- **Hoje:** -0.27 (😀 28 · 😐 179 · 😟 115) via finbert
+- **Média 14 dias:** -0.32
+- **Tendência:** ▃ ▅ ▃ ▃ ▁ ▁ ▁ ▃ ▃ ▃ ▃ ▃ ▃ ▃  (índice −1 medo … +1 otimismo)
+- **Ativos mais citados:** ADA-USD (56), PETR4.SA (38), VALE3.SA (32), NVDA (32), AAPL (28), BBDC4.SA (27)
 
 ## Carteira simulada (paper — o bot operando sozinho)
 
-- **Valor:** R$10,700.70  (**+7.01%** vs R$10,000 inicial)
-- **Posições abertas:** 12 · **Caixa:** R$434.15
+- **Valor:** R$10,704.29  (**+7.04%** vs R$10,000 inicial)
+- **Posições abertas:** 12 · **Caixa:** R$437.74
 - **Operações fechadas:** 258 (102 no lucro)
 - **Carteira:** AFHI11, AZPL11, GARE11, HGCR11, HREC11, KFOF11, KNHF11, KNHY11, KNSC11, MCCI11, TJKB11, XPML11
 
 ### Desempenho vs benchmark
-- **Período:** 178 dias · **Bot:** +7.01% · **CDI:** +6.44% (a.a. 13.65%)
-- **Alpha vs CDI:** +0.57 pontos percentuais — ✅ acima do CDI
+- **Período:** 179 dias · **Bot:** +7.04% · **CDI:** +6.71% (a.a. 14.15%)
+- **Alpha vs CDI:** +0.34 pontos percentuais — ✅ acima do CDI
 
 
 ### Expectativa estatística (operações fechadas)
@@ -36,7 +36,7 @@ _Gerado em 29/11/2026 02:50._
 
 ### O que o bot aprendeu até aqui
 - Melhor perfil de pick: **75-80|12+|neutro** (6 obs, 100% bateram o CDI, +162.0% médio sobre o CDI a.a.).
-- Sentimento → retorno ~7 dias depois: medo: -0.42% (n=52) · neutro: +0.54% (n=113)
+- Sentimento → retorno ~7 dias depois: medo: -0.35% (n=53) · neutro: +0.54% (n=113)
 
 ## FIIs — screening do dia
 
