@@ -1,15 +1,15 @@
-# Monitor de cripto — 2026-11-30
+# Monitor de cripto — 2026-12-01
 
-_Gerado em 2026-11-30T02:17:52 UTC._
+_Gerado em 2026-12-01T09:38:30 UTC._
 
 ## Mercado agora
 
 | Par | Preço | Spread | Desequilíbrio do book | Fonte |
 |---|---|---|---|---|
-| BTCUSDT | US$ 59,895.65 | 0.0002% | 0.60 | gateio |
-| ETHUSDT | US$ 1,651.21 | 0.0006% | 0.32 | gateio |
-| SOLUSDT | US$ 71.17 | 0.0140% | 0.55 | gateio |
-| BNBUSDT | US$ 554.35 | 0.0180% | 0.56 | gateio |
+| BTCUSDT | US$ 61,176.65 | 0.0002% | 0.15 | gateio |
+| ETHUSDT | US$ 1,709.01 | 0.0006% | 0.69 | gateio |
+| SOLUSDT | US$ 73.64 | 0.0136% | 0.58 | gateio |
+| BNBUSDT | US$ 566.50 | 0.0353% | 0.48 | gateio |
 
 ## Carrego de funding (líquido de custo)
 
@@ -20,19 +20,10 @@ _Gerado em 2026-11-30T02:17:52 UTC._
 
 | Par | Score | Sinal | RSI 14 | ADX | ATR |
 |---|---|---|---|---|---|
-| BTCUSDT | 44.5 | fora | 49.0 | 18.3 | 1.63% |
-| ETHUSDT | 25.7 | fora | 44.1 | 24.2 | 1.89% |
-| SOLUSDT | 48.6 | fora | 50.4 | 13.9 | 2.01% |
-| BNBUSDT | 50.3 | fora | 51.4 | 18.2 | 1.49% |
-
-## Validação fora da amostra (4h)
-
-| Par | Janelas | Retorno OOS | Sharpe OOS | Janelas + | Aprovado |
-|---|---|---|---|---|---|
-| BTCUSDT | — | — | — | — | erro |
-| ETHUSDT | — | — | — | — | erro |
-| SOLUSDT | — | — | — | — | erro |
-| BNBUSDT | — | — | — | — | erro |
+| BTCUSDT | 55.0 | fora | 59.2 | 17.8 | 1.72% |
+| ETHUSDT | 61.1 | fora | 59.8 | 19.8 | 1.96% |
+| SOLUSDT | 65.0 | fora | 61.1 | 13.9 | 1.97% |
+| BNBUSDT | 59.4 | fora | 60.4 | 15.5 | 1.50% |
 
 ## Custo de referência
 
