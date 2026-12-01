@@ -181,3 +181,4 @@
 {"data": "2026-11-28", "positivo": 31, "negativo": 122, "neutro": 187, "indice_sentimento": -0.2676, "metodo": "finbert"}
 {"data": "2026-11-29", "positivo": 33, "negativo": 107, "neutro": 177, "indice_sentimento": -0.2334, "metodo": "finbert"}
 {"data": "2026-11-30", "positivo": 28, "negativo": 115, "neutro": 179, "indice_sentimento": -0.2702, "metodo": "finbert"}
+{"data": "2026-12-01", "positivo": 42, "negativo": 90, "neutro": 172, "indice_sentimento": -0.1579, "metodo": "finbert"}
