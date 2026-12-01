@@ -1,16 +1,16 @@
 {
-  "gerado_em": "2026-11-28T02:58:32.396877+00:00",
+  "gerado_em": "2026-12-01T09:36:43.096624+00:00",
   "dinheiro_real": false,
   "aviso": "Preços reais, dinheiro simulado. Nenhuma ordem foi enviada a corretora.",
-  "patrimonio": 51008.42,
+  "patrimonio": 50996.42,
   "aportado": 35000.0,
-  "resultado": 16008.42,
-  "resultado_pct": 45.74,
-  "caixa": 16053.13,
+  "resultado": 15996.42,
+  "resultado_pct": 45.7,
+  "caixa": 16061.28,
   "custo_pago": 54.82,
   "imposto_pago": 1383.55,
-  "referencia_cdi": 48973.57,
-  "tir_cdi_pct": 11.15,
+  "referencia_cdi": 49017.53,
+  "tir_cdi_pct": 11.18,
   "tir_pct": 12.51,
   "posicoes": [
     {
@@ -34,11 +34,11 @@
     {
       "ticker": "BTC-BRL",
       "cotas": 0.001286,
-      "preco": 347517.92,
-      "valor": 446.76,
+      "preco": 331839.29,
+      "valor": 426.61,
       "custo_medio": 332707.91,
-      "resultado_pct": 4.45,
-      "peso_pct": 0.9
+      "resultado_pct": -0.26,
+      "peso_pct": 0.8
     },
     {
       "ticker": "GOLD11.SA",
@@ -88,11 +88,11 @@
   ],
   "exposicao_cambial": {
     "por_moeda": {
-      "BRL": 88.3,
-      "USD": 11.7
+      "BRL": 88.4,
+      "USD": 11.6
     },
-    "estrangeira_pct": 11.7,
-    "local_pct": 88.3
+    "estrangeira_pct": 11.6,
+    "local_pct": 88.4
   },
   "serie": [
     {
@@ -8773,28 +8773,12 @@
     },
     {
       "data": "2026-11-27",
-      "total": 51008.42,
+      "total": 50996.42,
       "aportado": 35000.0,
       "cota": 1.0
     }
   ],
   "ultimas_ordens": [
-    {
-      "quando": "2026-08-23T22:18:58+00:00",
-      "resumo": "compra de R$ 224.35 em IVVB11.SA",
-      "cotas": 0.5439329806709833,
-      "custo": 0.1402,
-      "data": "2026-02-02",
-      "dia": 1278,
-      "ganho": 0.0,
-      "imposto": 0.0,
-      "motivo": "rodízio: está 3.6 pontos abaixo do alvo de 36%",
-      "preco": 412.200012,
-      "simulado": true,
-      "ticker": "IVVB11.SA",
-      "tipo": "compra",
-      "valor_bruto": 224.35
-    },
     {
       "quando": "2026-08-23T22:18:58+00:00",
       "resumo": "compra de R$ 451.81 em IVVB11.SA",
@@ -8989,10 +8973,10 @@
     }
   ],
   "auditoria": {
-    "eventos": 3053,
+    "eventos": 3055,
     "cadeia_intacta": true,
     "quebras": 0,
-    "hash_final": "711763770a65178e435c57d40a761a5b7c0d8c98bdbf10e494e2ef14425d016b",
+    "hash_final": "500ba665cc59da124ed1ceebc90aab7c0a0489f7e9efb70307f071a3a96096d4",
     "primeiro_evento": "2026-08-23T22:18:48+00:00"
   },
   "satelite": {
@@ -9009,11 +8993,11 @@
     "reserva_por_fora": true
   },
   "juro": {
-    "cdi_anual_pct": 14.29,
+    "cdi_anual_pct": 14.28,
     "ipca_12m_pct": 4.63,
     "juro_real_bruto_pct": 9.23,
-    "juro_real_liquido_pct": 7.19,
-    "premio_da_bolsa_pp": -0.69,
+    "juro_real_liquido_pct": 7.18,
+    "premio_da_bolsa_pp": -0.68,
     "teto_de_risco_sugerido_pct": 20.0,
     "veredito": "prêmio NEGATIVO de -0.7 pontos: a renda fixa paga 7.2% real líquido, acima do que a bolsa espera no longo prazo. Correr risco aqui é pagar para ter risco"
   }
