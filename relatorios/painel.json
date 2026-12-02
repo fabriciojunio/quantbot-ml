@@ -1,98 +1,98 @@
 {
-  "gerado_em": "2026-12-01T09:36:43.096624+00:00",
+  "gerado_em": "2026-12-02T16:26:57.142026+00:00",
   "dinheiro_real": false,
   "aviso": "Preços reais, dinheiro simulado. Nenhuma ordem foi enviada a corretora.",
-  "patrimonio": 50996.42,
+  "patrimonio": 50979.52,
   "aportado": 35000.0,
-  "resultado": 15996.42,
-  "resultado_pct": 45.7,
-  "caixa": 16061.28,
+  "resultado": 15979.52,
+  "resultado_pct": 45.66,
+  "caixa": 16069.44,
   "custo_pago": 54.82,
   "imposto_pago": 1383.55,
-  "referencia_cdi": 49017.53,
-  "tir_cdi_pct": 11.18,
-  "tir_pct": 12.51,
+  "referencia_cdi": 49062.37,
+  "tir_cdi_pct": 11.16,
+  "tir_pct": 12.44,
   "posicoes": [
     {
       "ticker": "B5P211.SA",
       "cotas": 44.70103,
-      "preco": 115.73,
-      "valor": 5173.25,
+      "preco": 115.8,
+      "valor": 5176.38,
       "custo_medio": 85.63,
-      "resultado_pct": 35.15,
-      "peso_pct": 10.1
+      "resultado_pct": 35.23,
+      "peso_pct": 10.2
     },
     {
       "ticker": "BOVA11.SA",
       "cotas": 13.301694,
-      "preco": 174.01,
-      "valor": 2314.63,
+      "preco": 171.42,
+      "valor": 2280.18,
       "custo_medio": 118.09,
-      "resultado_pct": 47.35,
+      "resultado_pct": 45.16,
       "peso_pct": 4.5
     },
     {
       "ticker": "BTC-BRL",
       "cotas": 0.001286,
-      "preco": 331839.29,
-      "valor": 426.61,
+      "preco": 332422.18,
+      "valor": 427.36,
       "custo_medio": 332707.91,
-      "resultado_pct": -0.26,
+      "resultado_pct": -0.09,
       "peso_pct": 0.8
     },
     {
       "ticker": "GOLD11.SA",
       "cotas": 49.884437,
-      "preco": 20.89,
-      "valor": 1042.09,
+      "preco": 21.14,
+      "valor": 1054.56,
       "custo_medio": 11.35,
-      "resultado_pct": 84.04,
-      "peso_pct": 2.0
+      "resultado_pct": 86.24,
+      "peso_pct": 2.1
     },
     {
       "ticker": "IMAB11.SA",
       "cotas": 125.916075,
-      "preco": 121.7,
-      "valor": 15323.99,
+      "preco": 121.8,
+      "valor": 15336.58,
       "custo_medio": 105.13,
-      "resultado_pct": 15.76,
-      "peso_pct": 30.0
+      "resultado_pct": 15.86,
+      "peso_pct": 30.1
     },
     {
       "ticker": "IVVB11.SA",
       "cotas": 9.737484,
-      "preco": 458.01,
-      "valor": 4459.87,
+      "preco": 468.03,
+      "valor": 4557.43,
       "custo_medio": 296.45,
-      "resultado_pct": 54.5,
-      "peso_pct": 8.7
+      "resultado_pct": 57.88,
+      "peso_pct": 8.9
     },
     {
       "ticker": "SMAL11.SA",
       "cotas": 32.631545,
-      "preco": 109.7,
-      "valor": 3579.68,
+      "preco": 106.98,
+      "valor": 3490.92,
       "custo_medio": 111.26,
-      "resultado_pct": -1.4,
-      "peso_pct": 7.0
+      "resultado_pct": -3.85,
+      "peso_pct": 6.8
     },
     {
       "ticker": "XFIX11.SA",
       "cotas": 202.558899,
-      "preco": 12.91,
-      "valor": 2615.04,
+      "preco": 12.77,
+      "valor": 2586.68,
       "custo_medio": 11.23,
-      "resultado_pct": 14.96,
+      "resultado_pct": 13.71,
       "peso_pct": 5.1
     }
   ],
   "exposicao_cambial": {
     "por_moeda": {
-      "BRL": 88.4,
-      "USD": 11.6
+      "BRL": 88.2,
+      "USD": 11.8
     },
-    "estrangeira_pct": 11.6,
-    "local_pct": 88.4
+    "estrangeira_pct": 11.8,
+    "local_pct": 88.2
   },
   "serie": [
     {
@@ -8776,6 +8776,12 @@
       "total": 50996.42,
       "aportado": 35000.0,
       "cota": 1.0
+    },
+    {
+      "data": "2026-12-02",
+      "total": 50979.52,
+      "aportado": 35000.0,
+      "cota": 1.0
     }
   ],
   "ultimas_ordens": [
@@ -8973,10 +8979,10 @@
     }
   ],
   "auditoria": {
-    "eventos": 3055,
+    "eventos": 3057,
     "cadeia_intacta": true,
     "quebras": 0,
-    "hash_final": "500ba665cc59da124ed1ceebc90aab7c0a0489f7e9efb70307f071a3a96096d4",
+    "hash_final": "c854a5bf0ff190e223888f0239b76873c479ce68d1795cf4ef7655d2f395cfc2",
     "primeiro_evento": "2026-08-23T22:18:48+00:00"
   },
   "satelite": {
@@ -8993,11 +8999,11 @@
     "reserva_por_fora": true
   },
   "juro": {
-    "cdi_anual_pct": 14.28,
+    "cdi_anual_pct": 14.27,
     "ipca_12m_pct": 4.63,
-    "juro_real_bruto_pct": 9.23,
-    "juro_real_liquido_pct": 7.18,
-    "premio_da_bolsa_pp": -0.68,
+    "juro_real_bruto_pct": 9.22,
+    "juro_real_liquido_pct": 7.17,
+    "premio_da_bolsa_pp": -0.67,
     "teto_de_risco_sugerido_pct": 20.0,
     "veredito": "prêmio NEGATIVO de -0.7 pontos: a renda fixa paga 7.2% real líquido, acima do que a bolsa espera no longo prazo. Correr risco aqui é pagar para ter risco"
   }
