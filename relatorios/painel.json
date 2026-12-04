@@ -1,89 +1,89 @@
 {
-  "gerado_em": "2026-12-03T20:45:19.385290+00:00",
+  "gerado_em": "2026-12-04T10:27:18.664325+00:00",
   "dinheiro_real": false,
   "aviso": "Preços reais, dinheiro simulado. Nenhuma ordem foi enviada a corretora.",
-  "patrimonio": 50923.79,
+  "patrimonio": 50965.85,
   "aportado": 35000.0,
-  "resultado": 15923.79,
-  "resultado_pct": 45.5,
-  "caixa": 16077.6,
+  "resultado": 15965.85,
+  "resultado_pct": 45.62,
+  "caixa": 16085.76,
   "custo_pago": 54.82,
   "imposto_pago": 1383.55,
   "referencia_cdi": 49084.39,
   "tir_cdi_pct": 11.17,
-  "tir_pct": 12.39,
+  "tir_pct": 12.42,
   "posicoes": [
     {
       "ticker": "B5P211.SA",
       "cotas": 44.70103,
-      "preco": 115.87,
-      "valor": 5179.51,
+      "preco": 115.95,
+      "valor": 5183.08,
       "custo_medio": 85.63,
-      "resultado_pct": 35.31,
+      "resultado_pct": 35.41,
       "peso_pct": 10.2
     },
     {
       "ticker": "BOVA11.SA",
       "cotas": 13.301694,
-      "preco": 168.1,
-      "valor": 2236.01,
+      "preco": 168.36,
+      "valor": 2239.47,
       "custo_medio": 118.09,
-      "resultado_pct": 42.34,
+      "resultado_pct": 42.56,
       "peso_pct": 4.4
     },
     {
       "ticker": "BTC-BRL",
       "cotas": 0.001286,
-      "preco": 290775.52,
-      "valor": 373.82,
+      "preco": 295803.93,
+      "valor": 380.28,
       "custo_medio": 332707.91,
-      "resultado_pct": -12.6,
+      "resultado_pct": -11.09,
       "peso_pct": 0.7
     },
     {
       "ticker": "GOLD11.SA",
       "cotas": 49.884437,
-      "preco": 22.02,
-      "valor": 1098.46,
+      "preco": 21.96,
+      "valor": 1095.46,
       "custo_medio": 11.35,
-      "resultado_pct": 93.99,
-      "peso_pct": 2.2
+      "resultado_pct": 93.47,
+      "peso_pct": 2.1
     },
     {
       "ticker": "IMAB11.SA",
       "cotas": 125.916075,
-      "preco": 122.1,
-      "valor": 15374.35,
+      "preco": 122.26,
+      "valor": 15394.5,
       "custo_medio": 105.13,
-      "resultado_pct": 16.14,
+      "resultado_pct": 16.3,
       "peso_pct": 30.2
     },
     {
       "ticker": "IVVB11.SA",
       "cotas": 9.737484,
-      "preco": 474.27,
-      "valor": 4618.2,
+      "preco": 474.65,
+      "valor": 4621.9,
       "custo_medio": 296.45,
-      "resultado_pct": 59.99,
+      "resultado_pct": 60.11,
       "peso_pct": 9.1
     },
     {
       "ticker": "SMAL11.SA",
       "cotas": 32.631545,
-      "preco": 103.99,
-      "valor": 3393.35,
+      "preco": 104.1,
+      "valor": 3396.94,
       "custo_medio": 111.26,
-      "resultado_pct": -6.54,
+      "resultado_pct": -6.44,
       "peso_pct": 6.7
     },
     {
       "ticker": "XFIX11.SA",
       "cotas": 202.558899,
-      "preco": 12.7,
-      "valor": 2572.5,
+      "preco": 12.68,
+      "valor": 2568.45,
       "custo_medio": 11.23,
-      "resultado_pct": 13.09,
-      "peso_pct": 5.1
+      "resultado_pct": 12.91,
+      "peso_pct": 5.0
     }
   ],
   "exposicao_cambial": {
@@ -8785,7 +8785,7 @@
     },
     {
       "data": "2026-12-03",
-      "total": 50923.79,
+      "total": 50965.85,
       "aportado": 35000.0,
       "cota": 1.0
     }
@@ -8985,10 +8985,10 @@
     }
   ],
   "auditoria": {
-    "eventos": 3059,
+    "eventos": 3061,
     "cadeia_intacta": true,
     "quebras": 0,
-    "hash_final": "8a3a7516409edd1c03163152740e9f12ba03388d671a19441435764f281b1be2",
+    "hash_final": "5db3b21679df21f9341cd100a6ccbf5658147512bcdb2e3e4f0cdfa8716edcb9",
     "primeiro_evento": "2026-08-23T22:18:48+00:00"
   },
   "satelite": {
