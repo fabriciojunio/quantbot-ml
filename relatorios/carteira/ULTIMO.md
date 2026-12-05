@@ -1,29 +1,29 @@
-# Carteira — 2026-12-03
+# Carteira — 2026-12-04
 
-_Gerado em 2026-12-04T10:44:16 UTC. Este relatório mede; não recomenda._
+_Gerado em 2026-12-05T02:58:46 UTC. Este relatório mede; não recomenda._
 
 ## Regime de mercado
 
 **Regime desfavorável: tendência e cdi ambos contra** (score 0.0/100)
 
-- Índice em 12 meses: +8.40%
+- Índice em 12 meses: +7.51%
 - CDI em 12 meses: +14.26%
-- Excesso sobre o CDI: -5.87 p.p.
+- Excesso sobre o CDI: -6.75 p.p.
 - Acima da média de 200 dias: não
 
 ## Sinais por ativo
 
 | Ativo | Preço | Momentum 12m | Ranking | Vol. anual | Acima da média 200 |
 |---|---|---|---|---|---|
-| BOVA11 | R$ 168.36 | +2.15% | 0.56 | 39.8% | não |
-| IVVB11 | R$ 474.65 | +8.02% | 1.00 | 25.2% | sim |
-| SMAL11 | R$ 104.10 | +0.36% | 0.11 | 67.8% | não |
-| DIVO11 | R$ 121.85 | +1.35% | 0.44 | 37.2% | não |
-| IMAB11 | R$ 122.26 | +21.12% | 0.78 | 14.5% | sim |
-| B5P211 | R$ 115.95 | +23.08% | 0.89 | 4.7% | sim |
-| FIXA11 | R$ 20.25 | +23.70% | 0.67 | 14.4% | sim |
-| XFIX11 | R$ 12.68 | -1.18% | 0.22 | 19.7% | não |
-| GOLD11 | R$ 21.96 | -3.99% | 0.33 | 30.0% | não |
+| BOVA11 | R$ 167.55 | +0.48% | 0.44 | 39.4% | não |
+| IVVB11 | R$ 469.70 | +6.63% | 1.00 | 25.3% | sim |
+| SMAL11 | R$ 103.40 | -2.99% | 0.11 | 67.6% | não |
+| DIVO11 | R$ 121.35 | -0.26% | 0.33 | 36.7% | não |
+| IMAB11 | R$ 121.45 | +20.04% | 0.78 | 14.6% | sim |
+| B5P211 | R$ 115.89 | +22.95% | 0.89 | 4.7% | sim |
+| FIXA11 | R$ 20.38 | +24.16% | 0.67 | 14.4% | sim |
+| XFIX11 | R$ 12.67 | -1.73% | 0.22 | 19.6% | não |
+| GOLD11 | R$ 22.34 | -3.55% | 0.56 | 30.2% | não |
 
 ## Alocação sugerida pela regra
 
