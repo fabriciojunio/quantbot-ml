@@ -1,6 +1,6 @@
 {
   "capital_inicial": 10000.0,
-  "caixa": 389.86,
+  "caixa": 330.84,
   "posicoes": {
     "HREC11": {
       "ticker": "HREC11",
@@ -11,22 +11,9 @@
       "dy_entrada": 12.62,
       "sentimento_entrada": "medo",
       "ultima_avaliacao": "2026-11-12",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 6.81,
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 7.12,
       "custo_entrada": 1.62
-    },
-    "KNHY11": {
-      "ticker": "KNHY11",
-      "cotas": 9.0,
-      "preco_entrada": 90.85,
-      "data_entrada": "2026-11-13",
-      "score_entrada": 77.3,
-      "dy_entrada": 13.32,
-      "sentimento_entrada": "medo",
-      "ultima_avaliacao": "2026-11-13",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 6.3,
-      "custo_entrada": 1.49
     },
     "AFHI11": {
       "ticker": "AFHI11",
@@ -37,8 +24,8 @@
       "dy_entrada": 12.98,
       "sentimento_entrada": "medo",
       "ultima_avaliacao": "2026-11-20",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 4.07,
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 4.36,
       "custo_entrada": 1.5
     },
     "KFOF11": {
@@ -50,8 +37,8 @@
       "dy_entrada": 12.84,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-11-27",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 2.03,
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 2.32,
       "custo_entrada": 1.49
     },
     "HGCR11": {
@@ -63,8 +50,8 @@
       "dy_entrada": 13.2,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-11-27",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 2.24,
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 2.56,
       "custo_entrada": 1.6
     },
     "XPML11": {
@@ -76,8 +63,8 @@
       "dy_entrada": 12.04,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-03",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 0.27,
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 0.54,
       "custo_entrada": 1.48
     },
     "GARE11": {
@@ -89,8 +76,8 @@
       "dy_entrada": 12.33,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-03",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 0.3,
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 0.6,
       "custo_entrada": 1.6
     },
     "PMLL11": {
@@ -102,8 +89,8 @@
       "dy_entrada": 12.07,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-03",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 0.29,
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 0.58,
       "custo_entrada": 1.6
     },
     "AZPL11": {
@@ -115,8 +102,8 @@
       "dy_entrada": 11.93,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-03",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 0.29,
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 0.58,
       "custo_entrada": 1.61
     },
     "KNIP11": {
@@ -128,8 +115,8 @@
       "dy_entrada": 11.91,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-03",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 0.28,
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 0.56,
       "custo_entrada": 1.59
     },
     "FATN11": {
@@ -141,8 +128,8 @@
       "dy_entrada": 12.26,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-04",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 0.0,
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 0.29,
       "custo_entrada": 1.56
     },
     "TJKB11": {
@@ -154,9 +141,22 @@
       "dy_entrada": 13.38,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-04",
-      "ultimo_provento": "2026-12-04",
-      "dividendos": 0.0,
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 0.28,
       "custo_entrada": 1.39
+    },
+    "HFOF11": {
+      "ticker": "HFOF11",
+      "cotas": 154.0,
+      "preco_entrada": 5.68,
+      "data_entrada": "2026-12-05",
+      "score_entrada": 80.1,
+      "dy_entrada": 12.48,
+      "sentimento_entrada": "neutro",
+      "ultima_avaliacao": "2026-12-05",
+      "ultimo_provento": "2026-12-05",
+      "dividendos": 0.0,
+      "custo_entrada": 1.6
     }
   },
   "fechadas": [
@@ -4800,6 +4800,24 @@
       "dy_entrada": 12.53,
       "sentimento_entrada": "neutro",
       "motivo": "saiu da lista de aprovados"
+    },
+    {
+      "ticker": "KNHY11",
+      "data_entrada": "2026-11-13",
+      "data_saida": "2026-12-05",
+      "preco_entrada": 90.85,
+      "preco_saida": 90.62,
+      "dias": 22,
+      "retorno_preco_pct": -0.25,
+      "dividendos": 6.3,
+      "dividendos_pct": 0.77,
+      "custo_total": 2.98,
+      "custo_pct": 0.364,
+      "retorno_total_pct": 0.15,
+      "score_entrada": 77.3,
+      "dy_entrada": 13.32,
+      "sentimento_entrada": "medo",
+      "motivo": "saiu da lista de aprovados"
     }
   ],
   "serie_valor": [
@@ -5482,6 +5500,10 @@
     {
       "data": "2026-12-04",
       "valor_total": 10494.8
+    },
+    {
+      "data": "2026-12-05",
+      "valor_total": 10529.01
     }
   ],
   "log": [
@@ -10182,6 +10204,23 @@
       "preco": 254.15,
       "score": 80.1,
       "dy": 13.38
+    },
+    {
+      "data": "2026-12-05",
+      "acao": "VENDER",
+      "ticker": "KNHY11",
+      "preco": 90.62,
+      "retorno_total_pct": 0.15,
+      "motivo": "saiu da lista de aprovados"
+    },
+    {
+      "data": "2026-12-05",
+      "acao": "COMPRAR",
+      "ticker": "HFOF11",
+      "cotas": 154.0,
+      "preco": 5.68,
+      "score": 80.1,
+      "dy": 12.48
     }
   ]
 }

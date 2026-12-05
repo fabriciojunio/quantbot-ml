@@ -32,13 +32,13 @@
       "soma_retorno_fwd": -10.833454553576297
     },
     "neutro": {
-      "n": 114,
-      "soma_retorno_fwd": 60.184069243093056
+      "n": 115,
+      "soma_retorno_fwd": 58.612616766676524
     },
     "otimismo": {
       "n": 0,
       "soma_retorno_fwd": 0.0
     }
   },
-  "atualizado_em": "2026-12-04"
+  "atualizado_em": "2026-12-05"
 }
