@@ -1,6 +1,6 @@
-# QuantBot — Relatório 2026-12-06
+# QuantBot — Relatório 2026-12-07
 
-_Gerado em 06/12/2026 02:59._
+_Gerado em 07/12/2026 03:03._
 
 ## Macro (Banco Central)
 
@@ -11,32 +11,32 @@ _Gerado em 06/12/2026 02:59._
 
 ## Sentimento do mercado (notícias)
 
-- **Hoje:** -0.33 (😀 23 · 😐 145 · 😟 116) via finbert
-- **Média 14 dias:** -0.28
-- **Tendência:** ▁ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃  (índice −1 medo … +1 otimismo)
-- **Ativos mais citados:** NVDA (54), ADA-USD (42), AAPL (36), MSFT (36), BTC-USD (31), PETR4.SA (31)
+- **Hoje:** -0.24 (😀 13 · 😐 99 · 😟 53) via finbert
+- **Média 14 dias:** -0.27
+- **Tendência:** ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃  (índice −1 medo … +1 otimismo)
+- **Ativos mais citados:** ADA-USD (55), NVDA (52), MSFT (37), AAPL (37), BTC-USD (31), PETR4.SA (29)
 
 ## Carteira simulada (paper — o bot operando sozinho)
 
-- **Valor:** R$10,525.92  (**+5.26%** vs R$10,000 inicial)
-- **Posições abertas:** 12 · **Caixa:** R$304.36
-- **Operações fechadas:** 273 (107 no lucro)
-- **Carteira:** AFHI11, AZPL11, FATN11, GARE11, HGBS11, HGCR11, HREC11, KFOF11, KNIP11, PMLL11, XPLG11, XPML11
+- **Valor:** R$10,522.83  (**+5.23%** vs R$10,000 inicial)
+- **Posições abertas:** 12 · **Caixa:** R$324.66
+- **Operações fechadas:** 275 (107 no lucro)
+- **Carteira:** AFHI11, AZPL11, FATN11, GARE11, HFOF11, HGCR11, HREC11, KFOF11, KNIP11, PMLL11, TJKB11, XPML11
 
 ### Desempenho vs benchmark
-- **Período:** 185 dias · **Bot:** +5.26% · **CDI:** +6.70% (a.a. 13.65%)
-- **Alpha vs CDI:** -1.44 pontos percentuais — ❌ abaixo do CDI
+- **Período:** 186 dias · **Bot:** +5.23% · **CDI:** +6.74% (a.a. 13.65%)
+- **Alpha vs CDI:** -1.51 pontos percentuais — ❌ abaixo do CDI
 
 
 ### Expectativa estatística (operações fechadas)
-- **Win rate:** 39% (107/273)
-- **Ganho médio:** +3.65% · **Perda média:** -1.81%
-- **Payoff (ganho/perda):** 2.01 · **Expectancy/trade:** +0.33% — ✅ positiva
+- **Win rate:** 39% (107/275)
+- **Ganho médio:** +3.65% · **Perda média:** -1.79%
+- **Payoff (ganho/perda):** 2.03 · **Expectancy/trade:** +0.32% — ✅ positiva
 
 
 ### O que o bot aprendeu até aqui
 - Melhor perfil de pick: **75-80|12+|neutro** (6 obs, 100% bateram o CDI, +162.0% médio sobre o CDI a.a.).
-- Sentimento → retorno ~7 dias depois: medo: -0.20% (n=55) · neutro: +0.49% (n=116)
+- Sentimento → retorno ~7 dias depois: medo: -0.20% (n=55) · neutro: +0.47% (n=117)
 
 ## FIIs — screening do dia
 
