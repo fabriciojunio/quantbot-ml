@@ -1,6 +1,6 @@
 # Carteira — 2026-12-04
 
-_Gerado em 2026-12-05T02:58:46 UTC. Este relatório mede; não recomenda._
+_Gerado em 2026-12-08T07:12:45 UTC. Este relatório mede; não recomenda._
 
 ## Regime de mercado
 
@@ -19,9 +19,9 @@ _Gerado em 2026-12-05T02:58:46 UTC. Este relatório mede; não recomenda._
 | IVVB11 | R$ 469.70 | +6.63% | 1.00 | 25.3% | sim |
 | SMAL11 | R$ 103.40 | -2.99% | 0.11 | 67.6% | não |
 | DIVO11 | R$ 121.35 | -0.26% | 0.33 | 36.7% | não |
-| IMAB11 | R$ 121.45 | +20.04% | 0.78 | 14.6% | sim |
-| B5P211 | R$ 115.89 | +22.95% | 0.89 | 4.7% | sim |
-| FIXA11 | R$ 20.38 | +24.16% | 0.67 | 14.4% | sim |
+| IMAB11 | R$ 121.63 | +20.22% | 0.78 | 14.6% | sim |
+| B5P211 | R$ 115.93 | +22.99% | 0.89 | 4.7% | sim |
+| FIXA11 | R$ 20.39 | +24.22% | 0.67 | 14.4% | sim |
 | XFIX11 | R$ 12.67 | -1.73% | 0.22 | 19.6% | não |
 | GOLD11 | R$ 22.34 | -3.55% | 0.56 | 30.2% | não |
 
