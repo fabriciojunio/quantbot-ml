@@ -1,25 +1,25 @@
 {
-  "gerado_em": "2026-12-05T02:41:38.772254+00:00",
+  "gerado_em": "2026-12-08T06:55:36.204859+00:00",
   "dinheiro_real": false,
   "aviso": "Preços reais, dinheiro simulado. Nenhuma ordem foi enviada a corretora.",
-  "patrimonio": 50804.46,
+  "patrimonio": 50788.8,
   "aportado": 35000.0,
-  "resultado": 15804.46,
-  "resultado_pct": 45.16,
-  "caixa": 16093.93,
+  "resultado": 15788.8,
+  "resultado_pct": 45.11,
+  "caixa": 16102.11,
   "custo_pago": 54.82,
   "imposto_pago": 1383.55,
-  "referencia_cdi": 49106.42,
-  "tir_cdi_pct": 11.17,
-  "tir_pct": 12.3,
+  "referencia_cdi": 49128.47,
+  "tir_cdi_pct": 11.19,
+  "tir_pct": 12.29,
   "posicoes": [
     {
       "ticker": "B5P211.SA",
       "cotas": 44.70103,
-      "preco": 115.89,
-      "valor": 5180.4,
+      "preco": 115.93,
+      "valor": 5182.19,
       "custo_medio": 85.63,
-      "resultado_pct": 35.34,
+      "resultado_pct": 35.38,
       "peso_pct": 10.2
     },
     {
@@ -34,10 +34,10 @@
     {
       "ticker": "BTC-BRL",
       "cotas": 0.001286,
-      "preco": 295803.93,
-      "valor": 380.28,
+      "preco": 258242.88,
+      "valor": 331.99,
       "custo_medio": 332707.91,
-      "resultado_pct": -11.09,
+      "resultado_pct": -22.38,
       "peso_pct": 0.7
     },
     {
@@ -52,11 +52,11 @@
     {
       "ticker": "IMAB11.SA",
       "cotas": 125.916075,
-      "preco": 121.45,
-      "valor": 15292.51,
+      "preco": 121.63,
+      "valor": 15315.17,
       "custo_medio": 105.13,
-      "resultado_pct": 15.53,
-      "peso_pct": 30.1
+      "resultado_pct": 15.7,
+      "peso_pct": 30.2
     },
     {
       "ticker": "IVVB11.SA",
@@ -8791,7 +8791,7 @@
     },
     {
       "data": "2026-12-04",
-      "total": 50804.46,
+      "total": 50788.8,
       "aportado": 35000.0,
       "cota": 1.0
     }
@@ -8991,10 +8991,10 @@
     }
   ],
   "auditoria": {
-    "eventos": 3063,
+    "eventos": 3065,
     "cadeia_intacta": true,
     "quebras": 0,
-    "hash_final": "fac3e572e1aeb717bf472ffa02676a74d48e7e1cf3f30d366a7a7fcbc5701e3f",
+    "hash_final": "db35a31f4f5eb3e6cf37cf3e9b2494fb882597c3270b707cff17d957294d99bc",
     "primeiro_evento": "2026-08-23T22:18:48+00:00"
   },
   "satelite": {
@@ -9013,7 +9013,7 @@
   "juro": {
     "cdi_anual_pct": 14.26,
     "ipca_12m_pct": 4.63,
-    "juro_real_bruto_pct": 9.21,
+    "juro_real_bruto_pct": 9.2,
     "juro_real_liquido_pct": 7.16,
     "premio_da_bolsa_pp": -0.66,
     "teto_de_risco_sugerido_pct": 20.0,
