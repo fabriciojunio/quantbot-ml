@@ -1,98 +1,98 @@
 {
-  "gerado_em": "2026-12-10T09:03:02.604868+00:00",
+  "gerado_em": "2026-12-11T10:39:11.136345+00:00",
   "dinheiro_real": false,
   "aviso": "Preços reais, dinheiro simulado. Nenhuma ordem foi enviada a corretora.",
-  "patrimonio": 50677.9,
+  "patrimonio": 50461.46,
   "aportado": 35000.0,
-  "resultado": 15677.9,
-  "resultado_pct": 44.79,
-  "caixa": 16118.47,
+  "resultado": 15461.46,
+  "resultado_pct": 44.18,
+  "caixa": 16126.65,
   "custo_pago": 54.82,
   "imposto_pago": 1383.55,
-  "referencia_cdi": 49172.59,
+  "referencia_cdi": 49194.67,
   "tir_cdi_pct": 11.18,
-  "tir_pct": 12.18,
+  "tir_pct": 12.02,
   "posicoes": [
     {
       "ticker": "B5P211.SA",
       "cotas": 44.70103,
-      "preco": 116.27,
-      "valor": 5197.39,
+      "preco": 116.19,
+      "valor": 5193.81,
       "custo_medio": 85.63,
-      "resultado_pct": 35.78,
+      "resultado_pct": 35.69,
       "peso_pct": 10.3
     },
     {
       "ticker": "BOVA11.SA",
       "cotas": 13.301694,
-      "preco": 165.1,
-      "valor": 2196.11,
+      "preco": 162.94,
+      "valor": 2167.38,
       "custo_medio": 118.09,
-      "resultado_pct": 39.8,
+      "resultado_pct": 37.98,
       "peso_pct": 4.3
     },
     {
       "ticker": "BTC-BRL",
       "cotas": 0.001286,
-      "preco": 273029.66,
-      "valor": 351.0,
+      "preco": 268809.34,
+      "valor": 345.58,
       "custo_medio": 332707.91,
-      "resultado_pct": -17.94,
+      "resultado_pct": -19.21,
       "peso_pct": 0.7
     },
     {
       "ticker": "GOLD11.SA",
       "cotas": 49.884437,
-      "preco": 22.33,
-      "valor": 1113.92,
+      "preco": 22.07,
+      "valor": 1100.95,
       "custo_medio": 11.35,
-      "resultado_pct": 96.73,
+      "resultado_pct": 94.43,
       "peso_pct": 2.2
     },
     {
       "ticker": "IMAB11.SA",
       "cotas": 125.916075,
-      "preco": 121.55,
-      "valor": 15305.1,
+      "preco": 121.99,
+      "valor": 15360.5,
       "custo_medio": 105.13,
-      "resultado_pct": 15.62,
-      "peso_pct": 30.2
+      "resultado_pct": 16.04,
+      "peso_pct": 30.4
     },
     {
       "ticker": "IVVB11.SA",
       "cotas": 9.737484,
-      "preco": 468.39,
-      "valor": 4560.94,
+      "preco": 460.0,
+      "valor": 4479.24,
       "custo_medio": 296.45,
-      "resultado_pct": 58.0,
-      "peso_pct": 9.0
+      "resultado_pct": 55.17,
+      "peso_pct": 8.9
     },
     {
       "ticker": "SMAL11.SA",
       "cotas": 32.631545,
-      "preco": 100.6,
-      "valor": 3282.73,
+      "preco": 98.0,
+      "valor": 3197.89,
       "custo_medio": 111.26,
-      "resultado_pct": -9.58,
-      "peso_pct": 6.5
+      "resultado_pct": -11.92,
+      "peso_pct": 6.3
     },
     {
       "ticker": "XFIX11.SA",
       "cotas": 202.558899,
-      "preco": 12.6,
-      "valor": 2552.24,
+      "preco": 12.29,
+      "valor": 2489.45,
       "custo_medio": 11.23,
-      "resultado_pct": 12.2,
-      "peso_pct": 5.0
+      "resultado_pct": 9.44,
+      "peso_pct": 4.9
     }
   ],
   "exposicao_cambial": {
     "por_moeda": {
-      "BRL": 88.1,
-      "USD": 11.9
+      "BRL": 88.3,
+      "USD": 11.7
     },
-    "estrangeira_pct": 11.9,
-    "local_pct": 88.1
+    "estrangeira_pct": 11.7,
+    "local_pct": 88.3
   },
   "serie": [
     {
@@ -8806,6 +8806,12 @@
       "total": 50677.9,
       "aportado": 35000.0,
       "cota": 1.0
+    },
+    {
+      "data": "2026-12-10",
+      "total": 50461.46,
+      "aportado": 35000.0,
+      "cota": 1.0
     }
   ],
   "ultimas_ordens": [
@@ -9003,10 +9009,10 @@
     }
   ],
   "auditoria": {
-    "eventos": 3069,
+    "eventos": 3071,
     "cadeia_intacta": true,
     "quebras": 0,
-    "hash_final": "7f90c13357112aff238adcc082d318b4fc8343753b2667d417055033e77a0651",
+    "hash_final": "4effff7288258e6b60f8b8cbb4d8be378301c5578664dd9da4212aa17580a499",
     "primeiro_evento": "2026-08-23T22:18:48+00:00"
   },
   "satelite": {
@@ -9023,7 +9029,7 @@
     "reserva_por_fora": true
   },
   "juro": {
-    "cdi_anual_pct": 14.25,
+    "cdi_anual_pct": 14.24,
     "ipca_12m_pct": 4.63,
     "juro_real_bruto_pct": 9.19,
     "juro_real_liquido_pct": 7.15,
