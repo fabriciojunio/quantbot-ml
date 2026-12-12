@@ -1,7 +1,7 @@
 {
-  "carimbado_em": "2026-12-11T10:39:11+00:00",
-  "eventos": 3071,
-  "hash_final": "4effff7288258e6b60f8b8cbb4d8be378301c5578664dd9da4212aa17580a499",
+  "carimbado_em": "2026-12-12T10:46:21+00:00",
+  "eventos": 3073,
+  "hash_final": "45678bcba4e0e71dcad67bee432471c44d30a07588a4ea9267f8b42e7448660c",
   "intacta": true,
-  "assinatura": "9fc9c80bfaee3b2c58d19a1c69aae92ecd9f1158a01be5fbc013543c352fa4d8"
+  "assinatura": "3f02e7038f150b4b4877ec76352138f16554618649b742acff1e7f0812e54eb1"
 }
