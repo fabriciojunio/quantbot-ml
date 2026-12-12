@@ -24,6 +24,11 @@
       "n": 1,
       "soma_excedente": -19.48,
       "acertos": 0
+    },
+    "75-80|12+|medo": {
+      "n": 1,
+      "soma_excedente": -33.65,
+      "acertos": 0
     }
   },
   "sentimento": {
@@ -32,13 +37,13 @@
       "soma_retorno_fwd": -10.833454553576297
     },
     "neutro": {
-      "n": 121,
-      "soma_retorno_fwd": 46.96451654659881
+      "n": 122,
+      "soma_retorno_fwd": 44.968507425133446
     },
     "otimismo": {
       "n": 0,
       "soma_retorno_fwd": 0.0
     }
   },
-  "atualizado_em": "2026-12-11"
+  "atualizado_em": "2026-12-12"
 }
