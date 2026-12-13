@@ -1,6 +1,6 @@
-# QuantBot — Relatório 2026-12-12
+# QuantBot — Relatório 2026-12-13
 
-_Gerado em 12/12/2026 11:45._
+_Gerado em 13/12/2026 09:28._
 
 ## Macro (Banco Central)
 
@@ -11,21 +11,21 @@ _Gerado em 12/12/2026 11:45._
 
 ## Sentimento do mercado (notícias)
 
-- **Hoje:** -0.34 (😀 30 · 😐 142 · 😟 134) via finbert
-- **Média 14 dias:** -0.27
+- **Hoje:** -0.33 (😀 31 · 😐 144 · 😟 134) via finbert
+- **Média 14 dias:** -0.28
 - **Tendência:** ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃ ▃  (índice −1 medo … +1 otimismo)
-- **Ativos mais citados:** ITUB4.SA (64), ADA-USD (63), BBDC4.SA (63), PETR4.SA (48), BBAS3.SA (45), NVDA (42)
+- **Ativos mais citados:** ADA-USD (72), BBDC4.SA (65), ITUB4.SA (64), BBAS3.SA (50), NVDA (41), AAPL (37)
 
 ## Carteira simulada (paper — o bot operando sozinho)
 
-- **Valor:** R$10,318.85  (**+3.19%** vs R$10,000 inicial)
-- **Posições abertas:** 12 · **Caixa:** R$361.89
+- **Valor:** R$10,322.20  (**+3.22%** vs R$10,000 inicial)
+- **Posições abertas:** 12 · **Caixa:** R$365.24
 - **Operações fechadas:** 282 (108 no lucro)
 - **Carteira:** AFHI11, AZPL11, BRCO11, GARE11, HGBS11, HREC11, KFOF11, KNIP11, PMLL11, TJKB11, XPLG11, XPML11
 
 ### Desempenho vs benchmark
-- **Período:** 191 dias · **Bot:** +3.19% · **CDI:** +7.17% (a.a. 14.15%)
-- **Alpha vs CDI:** -3.98 pontos percentuais — ❌ abaixo do CDI
+- **Período:** 192 dias · **Bot:** +3.22% · **CDI:** +7.21% (a.a. 14.15%)
+- **Alpha vs CDI:** -3.99 pontos percentuais — ❌ abaixo do CDI
 
 
 ### Expectativa estatística (operações fechadas)
@@ -36,7 +36,7 @@ _Gerado em 12/12/2026 11:45._
 
 ### O que o bot aprendeu até aqui
 - Melhor perfil de pick: **75-80|12+|neutro** (6 obs, 100% bateram o CDI, +162.0% médio sobre o CDI a.a.).
-- Sentimento → retorno ~7 dias depois: medo: -0.20% (n=55) · neutro: +0.37% (n=122)
+- Sentimento → retorno ~7 dias depois: medo: -0.23% (n=56) · neutro: +0.37% (n=122)
 
 ## FIIs — screening do dia
 
