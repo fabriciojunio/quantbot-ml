@@ -1,6 +1,6 @@
 {
   "capital_inicial": 10000.0,
-  "caixa": 368.59,
+  "caixa": 274.19,
   "posicoes": {
     "HREC11": {
       "ticker": "HREC11",
@@ -11,8 +11,8 @@
       "dy_entrada": 12.62,
       "sentimento_entrada": "medo",
       "ultima_avaliacao": "2026-12-12",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 9.91,
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 10.52,
       "custo_entrada": 1.62
     },
     "AFHI11": {
@@ -24,8 +24,8 @@
       "dy_entrada": 12.98,
       "sentimento_entrada": "medo",
       "ultima_avaliacao": "2026-11-20",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 6.97,
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 7.56,
       "custo_entrada": 1.5
     },
     "KFOF11": {
@@ -37,8 +37,8 @@
       "dy_entrada": 12.84,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-11-27",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 4.93,
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 5.5,
       "custo_entrada": 1.49
     },
     "XPML11": {
@@ -50,8 +50,8 @@
       "dy_entrada": 12.04,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-03",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 2.97,
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 3.5,
       "custo_entrada": 1.48
     },
     "GARE11": {
@@ -63,8 +63,8 @@
       "dy_entrada": 12.33,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-03",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 3.3,
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 3.89,
       "custo_entrada": 1.6
     },
     "PMLL11": {
@@ -76,8 +76,8 @@
       "dy_entrada": 12.07,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-03",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 3.19,
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 3.77,
       "custo_entrada": 1.6
     },
     "AZPL11": {
@@ -89,8 +89,8 @@
       "dy_entrada": 11.93,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-03",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 3.19,
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 3.77,
       "custo_entrada": 1.61
     },
     "KNIP11": {
@@ -102,8 +102,8 @@
       "dy_entrada": 11.91,
       "sentimento_entrada": "neutro",
       "ultima_avaliacao": "2026-12-03",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 3.08,
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 3.65,
       "custo_entrada": 1.59
     },
     "HGBS11": {
@@ -115,8 +115,8 @@
       "dy_entrada": 11.49,
       "sentimento_entrada": "medo",
       "ultima_avaliacao": "2026-12-10",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 1.08,
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 1.61,
       "custo_entrada": 1.55
     },
     "XPLG11": {
@@ -128,8 +128,8 @@
       "dy_entrada": 11.06,
       "sentimento_entrada": "medo",
       "ultima_avaliacao": "2026-12-10",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 0.96,
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 1.44,
       "custo_entrada": 1.45
     },
     "BRCO11": {
@@ -141,22 +141,22 @@
       "dy_entrada": 10.56,
       "sentimento_entrada": "medo",
       "ultima_avaliacao": "2026-12-11",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 0.72,
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 1.2,
       "custo_entrada": 1.52
     },
-    "TJKB11": {
-      "ticker": "TJKB11",
-      "cotas": 3.0,
-      "preco_entrada": 253.74,
-      "data_entrada": "2026-12-12",
-      "score_entrada": 77.0,
-      "dy_entrada": 13.4,
+    "ALZR11": {
+      "ticker": "ALZR11",
+      "cotas": 90.0,
+      "preco_entrada": 9.42,
+      "data_entrada": "2026-12-16",
+      "score_entrada": 76.8,
+      "dy_entrada": 10.6,
       "sentimento_entrada": "medo",
-      "ultima_avaliacao": "2026-12-12",
-      "ultimo_provento": "2026-12-14",
-      "dividendos": 0.56,
-      "custo_entrada": 1.39
+      "ultima_avaliacao": "2026-12-16",
+      "ultimo_provento": "2026-12-16",
+      "dividendos": 0.0,
+      "custo_entrada": 1.55
     }
   },
   "fechadas": [
@@ -5016,6 +5016,24 @@
       "dy_entrada": 12.26,
       "sentimento_entrada": "neutro",
       "motivo": "saiu da lista de aprovados"
+    },
+    {
+      "ticker": "TJKB11",
+      "data_entrada": "2026-12-12",
+      "data_saida": "2026-12-16",
+      "preco_entrada": 253.74,
+      "preco_saida": 250.07,
+      "dias": 4,
+      "retorno_preco_pct": -1.45,
+      "dividendos": 0.56,
+      "dividendos_pct": 0.07,
+      "custo_total": 2.76,
+      "custo_pct": 0.362,
+      "retorno_total_pct": -1.74,
+      "score_entrada": 77.0,
+      "dy_entrada": 13.4,
+      "sentimento_entrada": "medo",
+      "motivo": "saiu da lista de aprovados"
     }
   ],
   "serie_valor": [
@@ -5738,6 +5756,10 @@
     {
       "data": "2026-12-14",
       "valor_total": 10325.55
+    },
+    {
+      "data": "2026-12-16",
+      "valor_total": 10222.62
     }
   ],
   "log": [
@@ -10642,6 +10664,23 @@
       "preco": 253.74,
       "score": 77.0,
       "dy": 13.4
+    },
+    {
+      "data": "2026-12-16",
+      "acao": "VENDER",
+      "ticker": "TJKB11",
+      "preco": 250.07,
+      "retorno_total_pct": -1.74,
+      "motivo": "saiu da lista de aprovados"
+    },
+    {
+      "data": "2026-12-16",
+      "acao": "COMPRAR",
+      "ticker": "ALZR11",
+      "cotas": 90.0,
+      "preco": 9.42,
+      "score": 76.8,
+      "dy": 10.6
     }
   ]
 }
