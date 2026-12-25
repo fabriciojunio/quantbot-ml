@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-24T00:51:29.703206+00:00",
+  "gerado_em": "2026-12-25T00:47:34.518198+00:00",
   "dinheiro_real": false,
   "aviso": "Preços reais, dinheiro simulado. Nenhuma ordem foi enviada a corretora.",
-  "patrimonio": 50996.4,
+  "patrimonio": 50997.05,
   "aportado": 35000.0,
-  "resultado": 15996.4,
-  "resultado_pct": 45.7,
-  "caixa": 16200.52,
+  "resultado": 15997.05,
+  "resultado_pct": 45.71,
+  "caixa": 16208.74,
   "custo_pago": 54.82,
   "imposto_pago": 1383.55,
   "referencia_cdi": 49393.89,
@@ -34,10 +34,10 @@
     {
       "ticker": "BTC-BRL",
       "cotas": 0.001286,
-      "preco": 271754.66,
-      "valor": 349.36,
+      "preco": 265862.73,
+      "valor": 341.79,
       "custo_medio": 332707.91,
-      "resultado_pct": -18.32,
+      "resultado_pct": -20.09,
       "peso_pct": 0.7
     },
     {
@@ -8863,7 +8863,7 @@
     },
     {
       "data": "2026-12-23",
-      "total": 50996.4,
+      "total": 50997.05,
       "aportado": 35000.0,
       "cota": 1.0
     }
@@ -9063,10 +9063,10 @@
     }
   ],
   "auditoria": {
-    "eventos": 3089,
+    "eventos": 3091,
     "cadeia_intacta": true,
     "quebras": 0,
-    "hash_final": "8098dafbc5206d6f06e6568855a3c047a4f0cc06017bad2f4cdfc3e48a74a6fa",
+    "hash_final": "e43d8b2974e21ea96d52ac5b1888e0ccc4d462b0bffa78b69634cab76afd24c7",
     "primeiro_evento": "2026-08-23T22:18:48+00:00"
   },
   "satelite": {
