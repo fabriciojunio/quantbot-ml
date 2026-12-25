@@ -1,6 +1,6 @@
 # Carteira — 2026-12-23
 
-_Gerado em 2026-12-24T01:39:25 UTC. Este relatório mede; não recomenda._
+_Gerado em 2026-12-25T01:31:24 UTC. Este relatório mede; não recomenda._
 
 ## Regime de mercado
 
