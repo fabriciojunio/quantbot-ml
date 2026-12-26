@@ -1,17 +1,17 @@
 {
-  "gerado_em": "2026-12-25T00:47:34.518198+00:00",
+  "gerado_em": "2026-12-26T00:35:43.074416+00:00",
   "dinheiro_real": false,
   "aviso": "Preços reais, dinheiro simulado. Nenhuma ordem foi enviada a corretora.",
-  "patrimonio": 50997.05,
+  "patrimonio": 51005.28,
   "aportado": 35000.0,
-  "resultado": 15997.05,
-  "resultado_pct": 45.71,
-  "caixa": 16208.74,
+  "resultado": 16005.28,
+  "resultado_pct": 45.73,
+  "caixa": 16216.98,
   "custo_pago": 54.82,
   "imposto_pago": 1383.55,
-  "referencia_cdi": 49393.89,
-  "tir_cdi_pct": 11.18,
-  "tir_pct": 12.23,
+  "referencia_cdi": 49416.08,
+  "tir_cdi_pct": 11.2,
+  "tir_pct": 12.24,
   "posicoes": [
     {
       "ticker": "B5P211.SA",
@@ -8863,28 +8863,12 @@
     },
     {
       "data": "2026-12-23",
-      "total": 50997.05,
+      "total": 51005.28,
       "aportado": 35000.0,
       "cota": 1.0
     }
   ],
   "ultimas_ordens": [
-    {
-      "quando": "2026-08-23T22:18:58+00:00",
-      "resumo": "compra de R$ 451.81 em IVVB11.SA",
-      "cotas": 1.1278435031123981,
-      "custo": 0.2824,
-      "data": "2026-03-02",
-      "dia": 1296,
-      "ganho": 0.0,
-      "imposto": 0.0,
-      "motivo": "rodízio: está 4.8 pontos abaixo do alvo de 36%",
-      "preco": 400.350006,
-      "simulado": true,
-      "ticker": "IVVB11.SA",
-      "tipo": "compra",
-      "valor_bruto": 451.81
-    },
     {
       "quando": "2026-08-23T22:18:58+00:00",
       "resumo": "compra de R$ 614.49 em IVVB11.SA",
@@ -9063,10 +9047,10 @@
     }
   ],
   "auditoria": {
-    "eventos": 3091,
+    "eventos": 3093,
     "cadeia_intacta": true,
     "quebras": 0,
-    "hash_final": "e43d8b2974e21ea96d52ac5b1888e0ccc4d462b0bffa78b69634cab76afd24c7",
+    "hash_final": "7722470e3cf5f96d2c15f38544134a0e056c6ba2780ee7105119a6fd77594303",
     "primeiro_evento": "2026-08-23T22:18:48+00:00"
   },
   "satelite": {
@@ -9083,11 +9067,11 @@
     "reserva_por_fora": true
   },
   "juro": {
-    "cdi_anual_pct": 14.2,
+    "cdi_anual_pct": 14.19,
     "ipca_12m_pct": 4.82,
-    "juro_real_bruto_pct": 8.95,
-    "juro_real_liquido_pct": 6.92,
-    "premio_da_bolsa_pp": -0.42,
+    "juro_real_bruto_pct": 8.94,
+    "juro_real_liquido_pct": 6.91,
+    "premio_da_bolsa_pp": -0.41,
     "teto_de_risco_sugerido_pct": 20.0,
     "veredito": "prêmio NEGATIVO de -0.4 pontos: a renda fixa paga 6.9% real líquido, acima do que a bolsa espera no longo prazo. Correr risco aqui é pagar para ter risco"
   }
